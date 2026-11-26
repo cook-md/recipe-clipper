@@ -13,8 +13,9 @@ Version 0.1.0.
 
 - **Chrome:** [install from the Chrome Web Store](https://chromewebstore.google.com/detail/cooklang-recipe-clipper/fhiaocccadoipnppejkbaibbcoonehlo).
 - **Firefox:** [install from addons.mozilla.org](https://addons.mozilla.org/addon/cooklang-recipe-clipper/).
-- **Safari (macOS):** submitted to the Mac App Store and waiting for review. Until it
-  is listed, download the signed app from the
+- **Safari (macOS):** [install from the Mac App Store](https://apps.apple.com/app/cooklang-recipe-clipper/id6833593859),
+  open the app once, then tick the extension in Safari → Settings → Extensions. The same
+  app, signed and notarized outside the store, is on the
   [releases page](https://github.com/cook-md/recipe-clipper/releases).
 
 It has been run by hand in Chrome, Firefox and Safari 18.6 against cook.md, but not yet
